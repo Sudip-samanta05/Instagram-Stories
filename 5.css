@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy';
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    background-color: skyblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#card{
+    height: 480px;
+    width: 300px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid pink;
+    position: absolute;
+}
+#instastory{
+    height: 120px;
+    width: 100%;
+    border-bottom: 1px solid aqua;
+    padding: 20px;
+    white-space: nowrap;
+     overflow-x: auto;
+    overflow-y: hidden;
+
+}
+#instastory::-webkit-scrollbar{
+    display: none;
+}
+.story{
+     border: 3px solid rgb(255, 0, 30);
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: inline-block;
+   margin-right:5px ;
+   
+}
+.story img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+#full-screen{
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    display: none;
+}
